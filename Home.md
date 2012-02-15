@@ -1,0 +1,1 @@
+Welcome to the highcharts.com wiki!
