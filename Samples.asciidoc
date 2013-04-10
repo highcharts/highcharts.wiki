@@ -1,3 +1,0 @@
-= HighCharts Samples =
-
-= HighStocks Samples =
