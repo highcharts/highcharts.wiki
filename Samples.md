@@ -1,4 +1,0 @@
-# HighCharts Samples
-
-# HighStocks Samples
-
