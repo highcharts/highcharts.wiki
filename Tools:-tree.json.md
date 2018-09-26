@@ -1,3 +1,8 @@
+# Content
+
+[Structure](#Structure)
+[]
+
 ### Structure
 ```
 interface INode {
