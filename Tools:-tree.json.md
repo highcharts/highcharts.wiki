@@ -2,7 +2,7 @@
 - [Structure](#user-content-structure)
 - [Changes since v6.1](#user-content-changes-since-v61)
 
-### Structure
+## Structure
 ```
 interface INode {
     children: Dictionary<INode>;
@@ -63,7 +63,7 @@ interface IType {
 }
 ```
 
-### Changes since v6.1
+## Changes since v6.1
 - All color strings are of type `Highcharts.ColorString`.
 - All style options are of type `Highcharts.CSSObject`.
 - All style options do not contain a subtree anymore.
