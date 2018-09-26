@@ -1,6 +1,6 @@
 # Content
 - [Structure](#structure)
-- [Changes since v6.1](#user-content-changes-since-v61)
+- [Changes since v6.1](#changes-since-v61)
 
 ### Structure
 ```
