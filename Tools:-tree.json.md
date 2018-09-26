@@ -1,6 +1,4 @@
-# tree.json
-
-Changes since v6.1:
+### Changes since v6.1:
 - all color strings are of type `Highcharts.ColorString`
 - all style options are of type `Highcharts.CSSObject`
 - all style options do not contain a subtree anymore
