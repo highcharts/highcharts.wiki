@@ -71,5 +71,6 @@ interface IType {
 - All style options have a JSON-based default value containing the subtree.
 - Some function options are of type `Highcharts./*...*/CallbackFunction`.
 - If no default value is defined, the default value should be `undefined`.
+- Default type for options with child nodes is `*` instead of `Object`.
 - In addition to `Array<T>`, a `Highcharts.Dictionary<T>` is sometimes used.
-- If an option has child properties and itself is a generic type containing `*`, the child properties are an option object, that replaces `*`. For example: `items: Array<number|*>` would become `items: Array<number|ItemsOptions>`, where ItemsOptions contains the child properties.
+- If an option has child nodes and itself is a generic type containing `*`, the child properties are an option object, that replaces `*`. For example: `items: Array<number|*>` would become `items: Array<number|ItemsOptions>`, where ItemsOptions contains the child nodes.
