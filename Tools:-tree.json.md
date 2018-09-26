@@ -11,6 +11,7 @@ interface INode {
 }
 
 interface IDoclet {
+    access?: string;
     context?: string;
     default?: IDefault;
     defaultByProduct?: Dictionary<string>;
