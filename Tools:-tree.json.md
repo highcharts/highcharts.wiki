@@ -1,7 +1,7 @@
 ### Structure
 ```
 interface INode {
-    children: utils.Dictionary<INode>;
+    children: Dictionary<INode>;
     doclet: IDoclet;
     meta: IMeta;
 }
