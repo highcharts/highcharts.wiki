@@ -1,3 +1,64 @@
+### Structure
+```
+interface INode {
+    children: utils.Dictionary<INode>;
+    doclet: IDoclet;
+    meta: IMeta;
+}
+
+interface IDoclet {
+    context?: string;
+    default?: IDefault;
+    defaultByProduct?: Dictionary<string>;
+    defaultvalue?: string;
+    deprecated?: boolean;
+    description?: string;
+    exclude?: Array<string>;
+    extends?: string;
+    products?: Array<string>;
+    sample?: ISample;
+    samples?: Array<ISample>;
+    see?: Array<string>;
+    since?: string;
+    tags?: Array<ITags>;
+    type?: IType;
+    undocumented?: boolean;
+    values?: string;
+}
+
+interface IMeta {
+    filename: string;
+    line: number;
+    lineEnd: number;
+    column?: number;
+    default?: (boolean|number|string);
+    fullname?: string;
+    name?: string;
+}
+
+interface IDefault {
+    value: string;
+    product: Array<string>;
+}
+
+interface ISample {
+    value: string;
+    products: Array<string>
+    name?: string;
+}
+
+interface ITags {
+    originalTitle: string;
+    text: string;
+    title: string;
+    value: string;
+}
+
+interface IType {
+    names: Array<string>;
+}
+```
+
 ### Changes since v6.1:
 - All color strings are of type `Highcharts.ColorString`.
 - All style options are of type `Highcharts.CSSObject`.
