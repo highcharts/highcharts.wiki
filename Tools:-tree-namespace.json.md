@@ -1,4 +1,5 @@
 # Tools: tree-namespace.json
+This file describes the namespace for Highcharts. It is available under https://api.highcharts.com/highcharts/tree-namespace.json.
 
 ## Content
 [Structure](#user-content-structure)
