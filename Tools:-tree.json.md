@@ -6,7 +6,7 @@ This file describes the options tree for Highcharts. It is available under [http
 - [Changes since v6.1](#user-content-changes-since-v61)
 
 ## Structure
-```
+```TypeScript
 interface INode {
     children: Dictionary<INode>;
     doclet: IDoclet;
