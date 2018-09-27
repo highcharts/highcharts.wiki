@@ -1,7 +1,7 @@
 # Content
-(Strcuture)[#user-content-structure]
+[Structure](#user-content-structure)
 
-# Strucuture
+# Structure
 ```
 interface INode {
     doclet: IDoclet;
