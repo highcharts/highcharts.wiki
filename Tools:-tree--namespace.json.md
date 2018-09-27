@@ -5,7 +5,7 @@ This file describes the namespace for Highcharts. It is available under https://
 [Structure](#user-content-structure)
 
 ## Structure
-```
+```TypeScript
 interface INode {
     doclet: IDoclet;
     children?: Array<INode>;
