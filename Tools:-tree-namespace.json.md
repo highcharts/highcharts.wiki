@@ -1,7 +1,9 @@
-# Content
+# Tools: tree-namespace.json
+
+## Content
 [Structure](#user-content-structure)
 
-# Structure
+## Structure
 ```
 interface INode {
     doclet: IDoclet;
