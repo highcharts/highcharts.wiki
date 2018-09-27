@@ -1,4 +1,5 @@
 # Tools: tree.json
+This file describes the options tree for Highcharts. It is available under [https://api.highcharts.com/highcharts/tree.json](https://api.highcharts.com/highcharts/tree.json).
 
 ## Content
 - [Structure](#user-content-structure)
