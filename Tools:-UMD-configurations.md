@@ -27,6 +27,7 @@
     </body>
 </html>
 ```
+
 File structure:
 - index.html
 - scripts/
