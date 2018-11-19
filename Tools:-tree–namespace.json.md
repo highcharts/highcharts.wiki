@@ -19,7 +19,7 @@ The `tree-namespace.json` file is an addition to `tree.json` and contains all cl
 - `undefined`, indicates an optional property or parameter
 - `"literal"`, a literal string type, similar to an enum value in other languages
 
-Additionally there are Highcharts types (like `Highcharts.Dictionary<T>`), globals types (like `global.GlobalSVGElement`), and global types (like `global.Date`). The distinction between globals and global is necessary to access some covered classes inside the Highcharts namespace. For now this is only related to the SVGElement. The `Highcharts.SVGElement` is a renderer class by Highcharts and the `global.SVGElement` is the element class by the browser. `globals.GlobalSVGElement` provides the necessary connection between these both namespaces.
+Additionally there are Highcharts types (like `Highcharts.Dictionary<T>`), globals types (like `globals.GlobalSVGElement`), and global types (like `global.Date`). The distinction between globals and global is necessary to access some covered classes inside the Highcharts namespace. For now this is only related to the SVGElement. The `Highcharts.SVGElement` is a renderer class by Highcharts and the `global.SVGElement` is the element class by the browser. `globals.GlobalSVGElement` provides the necessary connection between these both namespaces.
 
 ## Structure
 ```TypeScript
