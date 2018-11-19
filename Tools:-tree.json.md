@@ -2,8 +2,37 @@
 This file describes the options tree for Highcharts. It is available under [https://api.highcharts.com/highcharts/tree.json](https://api.highcharts.com/highcharts/tree.json).
 
 ## Content
+- [How To Use It]#user-content-how-to-use-it
 - [Structure](#user-content-structure)
 - [Changes since v6.1](#user-content-changes-since-v61)
+
+## How To Use It
+
+You can use this file to generate all additional interfaces of the `Highcharts.Options` interface. The root dictionary of the `tree.json` file is the `Highcharts.Options` interface itself. The following steps (preferably as a recursion) are necessary to produce a complete tree out of the file:
+
+1. Look at each node for the `doclet.extends` property. If you find one, split the string by space and comma and go to the corresponding node.
+
+2. First look there (at the corresponding node) for the `doclet.extends` property as well, and repeat there all these step list first, before you continue with the third step.
+
+3. **Copy** all doclet properties from there (the corresponding node), that the current node is missing.
+
+4. **Copy** all children nodes from there except for the ones, that are listed by the `doclet.exclude` array.
+
+Now you have a complete tree, which you might like to filter now, or use as the source for wrapper. The following steps (preferably as a recursion) are necessary to generate all necessary interfaces out of the tree: 
+
+1. Create for each node with children a blank interface and name it accordingly to you platform. For TypeScript the following steps are:
+
+1.1. Join the full node path and capitalize each path element's first letter. For example `plotOptions.series` becomes `PlotOptionsSeries`.
+
+1.2. Remove every `Options` string in the name and attach it to the end. For example `PlotOptionsSeries` becomes `PlotSeriesOptions`.
+
+2. Add all children to the interface with the following conditions:
+
+2.1. If a child of the node has children itself, repeat this step list for this child and apply the generated interface as the property type. For example the `series` property of `plotOptions` becomes of type `PlotOptionsSeries` in TypeScript.
+
+2.2. If the child's property type is not of kind `*` (any), but instead of a generic like `Array<*>`, only the `*` gets replaced. For example the `data` property with type `Array<*>` of the `series.line` option becomes of type Array<SeriesLineDataOptions>` in TypeScript.
+
+Now you have the complete set of interfaces for all options.
 
 ## Structure
 ```TypeScript
