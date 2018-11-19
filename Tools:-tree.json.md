@@ -2,7 +2,7 @@
 This file describes the options tree for Highcharts. It is available under [https://api.highcharts.com/highcharts/tree.json](https://api.highcharts.com/highcharts/tree.json).
 
 ## Content
-- [How To Use It]#user-content-how-to-use-it
+- [How To Use It](#user-content-how-to-use-it)
 - [Structure](#user-content-structure)
 - [Changes since v6.1](#user-content-changes-since-v61)
 
