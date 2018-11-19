@@ -8,12 +8,13 @@ This file describes the namespace for Highcharts. It is available under https://
 ## How To Use It
 
 The `tree-namespace.json` file is an addition to `tree.json` and contains all classes, interfaces, and types, which are not part of the options tree itself. Unlike the `tree.json` file though, the `tree-namespace.json` file is not generated out of the source files in the `js/` folder, but instead out of the combined files in the `code/` folder. The core types are based on TypeScript and contain:
-- `*` any type
+- `*`, could be any of the other types
 - `Array<T>` generic Array type, also `T[]`
 - `boolean`
 - `function`
 - `null`
 - `number`, also `double` in other languages
+- `object`, with unknown properties
 - `string`
 - `undefined`, indicates an optional property or parameter
 - `"literal"`, a literal string type, similar to an enum value in other languages
