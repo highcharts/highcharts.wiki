@@ -30,7 +30,7 @@ Now you have a complete tree, which you might like to filter, or use as the sour
 
    1. If a child of the node has children itself, repeat this step list for this child and apply the generated interface as the property type. For example the `series` property of `plotOptions` becomes of type `PlotSeriesOptions` in TypeScript.
 
-   2. If the child's property type is not of kind `*` (any), but instead of a generic like `Array<*>`, only the `*` gets replaced. For example the `data` property with type `Array<*>` of the `series.line` option becomes of type Array<SeriesLineDataOptions>` in TypeScript.
+   2. If the child's property type is not of kind `*` (any), but instead of a generic like `Array<*>`, only the `*` gets replaced. For example the `data` property with type `Array<*>` of the `series.line` option becomes of type `Array<SeriesLineDataOptions>` in TypeScript.
 
 Now you have the complete set of interfaces for all options.
 
