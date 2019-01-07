@@ -1,5 +1,5 @@
 # Tools: tree.json
-This file describes the options tree for Highcharts. It is available under [https://api.highcharts.com/highcharts/tree.json](https://api.highcharts.com/highcharts/tree.json).
+This file describes the options tree for Highcharts. It is available under [https://api.highcharts.com/highcharts/tree.json](https://api.highcharts.com/highcharts/tree.json). The `tree.json` file is created by JSDoc with the `./tools/jsdoc/plugins/highcharts.jsdoc.js` plugin and is based on the doclets in the `./js` directory. 
 
 ## Content
 - [How To Use It](#user-content-how-to-use-it)
