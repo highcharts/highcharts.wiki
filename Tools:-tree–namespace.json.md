@@ -1,5 +1,5 @@
 # Tools: tree-namespace.json
-This file describes the namespace for Highcharts. It is available under https://api.highcharts.com/highcharts/tree-namespace.json.
+This file describes the namespace for Highcharts. It is available under https://api.highcharts.com/highcharts/tree-namespace.json. The `tree-namespace.json` file is created by JSDoc with the [highcharts-documentation-generators/jsdoc/plugins/highcharts.namespace.js](https://github.com/highcharts/highcharts-documentation-generators/blob/master/jsdoc/plugins/highcharts.namespace.js) plugin and is based on the doclets in the `./code` directory. 
 
 ## Content
 - [How To Use It](#user-content-how-to-use-it) 
