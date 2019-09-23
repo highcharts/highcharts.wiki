@@ -1,5 +1,5 @@
 # Tools: tree.json
-This file describes the options tree for Highcharts. It is available under [https://api.highcharts.com/highcharts/tree.json](https://api.highcharts.com/highcharts/tree.json). The `tree.json` file is created by JSDoc with the `./tools/jsdoc/plugins/highcharts.jsdoc.js` plugin and is based on the doclets in the `./js` directory. 
+This file describes the options tree for Highcharts. It is available under [https://api.highcharts.com/highcharts/tree.json](https://api.highcharts.com/highcharts/tree.json). The `tree.json` file is created by JSDoc with the [jsdoc/plugins/highcharts.jsdoc.js](https://github.com/highcharts/highcharts-documentation-generators/blob/master/jsdoc/plugins/highcharts.jsdoc.js) plugin and is based on the doclets in the `./js` directory. 
 
 ## Content
 - [How To Use It](#user-content-how-to-use-it)
@@ -96,7 +96,13 @@ interface IType {
 }
 ```
 
-## Changes since v6.1
+Changes
+-------
+
+### Changes since v7.0
+- All data labels are of type `DataLabelsOptionsObject` or an inheritance.
+
+### Changes since v6.1
 - All color strings are of type `Highcharts.ColorString`.
 - All style options are of type `Highcharts.CSSObject`.
 - All style options do not contain a subtree anymore.
