@@ -4,7 +4,9 @@ This file describes the options tree for Highcharts. It is available under [http
 ## Content
 - [How To Use It](#user-content-how-to-use-it)
 - [Structure](#user-content-structure)
-- [Changes since v6.1](#user-content-changes-since-v61)
+- [Changes](#user-content-changes)
+  - [Changes since v7.0](#user-content-changes-since-v70)
+  - [Changes since v6.1](#user-content-changes-since-v61)
 
 ## How To Use It
 
