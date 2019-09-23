@@ -101,8 +101,12 @@ interface IType {
 Changes
 -------
 
+### Changes since v7.1
+- Add new type alias `Highcharts.ColorType`, that includes `Highcharts.ColorString`, `Highcharts.GradientColorObject`, or `Highcharts.PatternObject`.
+
 ### Changes since v7.0
-- All data labels are of type `DataLabelsOptionsObject` or an inheritance.
+- All color options are of type `Highcharts.ColorString`, `Highcharts.GradientColorObject`, or `Highcharts.PatternObject`
+- All dataLabels options are of type `Highcharts.DataLabelsOptionsObject` or an inheritance.
 
 ### Changes since v6.1
 - All color strings are of type `Highcharts.ColorString`.
