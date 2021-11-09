@@ -55,7 +55,6 @@ interface IDoclet {
     exclude?: Array<string>;
     extends?: string;
     products?: Array<string>;
-    sample?: ISample;
     samples?: Array<ISample>;
     see?: Array<string>;
     since?: string;
