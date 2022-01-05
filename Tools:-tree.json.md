@@ -12,7 +12,7 @@ This file describes the options tree for Highcharts. It is available under [http
 
 You can use this file to generate all additional interfaces of the `Highcharts.Options` interface. The root dictionary of the `tree.json` file is the `Highcharts.Options` interface itself. The following steps (preferably as a recursion) are necessary to produce a complete tree out of the file:
 
-1. Look at each node for the `doclet.extends` property. If you find one, split the string by space and comma and go to the corresponding node.
+1. Look at each node for the `doclet.extends` property. If you find one, split the string by space and comma and go to the corresponding node. While going along every node path check each node for a `doclet.extends` property and fulfil these (ones) before going on. Otherwise you might not find your original corresponding node you are looking for.
 
 2. First look there (at the corresponding node) for the `doclet.extends` property as well, and repeat there all these step list first, before you continue with the third step.
 
