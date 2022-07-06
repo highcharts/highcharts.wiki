@@ -93,7 +93,7 @@ function compose(ExampleClass: typeof Example) {
 // ... becomes ...
 
 function compose(ExampleClass: typeof Example) {
-    addEvent<{
+    addEvent<ExampleClass, {
         args: { id: string },
         result: (number|undefined)
     }>(ExampleClass, 'get', function (e): void {
