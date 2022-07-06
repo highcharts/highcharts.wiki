@@ -99,7 +99,7 @@ function compose(ExampleClass: typeof Example) {
     }>(ExampleClass, 'get', function (e): void {
 
         if (this instanceof InheritedExample) {
-            // instead of `e.defaultFunction` we skip before `e.preventDefault()`
+            // Instead of `e.defaultFunction()` we skip before `e.preventDefault()`
             return;
         }
 
@@ -113,7 +113,7 @@ function compose(ExampleClass: typeof Example) {
             e.result = NaN;
         }
 
-        // Makes sure that e.result gets not replaced by the default function
+        // It prevents replacement of our `e.result` with one by the default function
         e.preventDefault();
     });
 }
