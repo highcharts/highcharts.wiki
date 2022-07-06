@@ -1,19 +1,19 @@
-The usage of **`wrap`** is not compatible with async ESM imports and therefore has become deprecated.
+Usage of **`wrap`** is not compatible with async ESM imports and therefore has become deprecated.
 Instead the event system has been improved to make it suitable as an alternative to the **`wrap`** method.
-The following example gives you an insight into the necessary steps to replace **`wrap`** with events.
+The following steps have to be addressed to make the transition to events work:
 
 1. The function of interest has to emit an event with **`event.args`** and **`event.result`**.
 
-2. In most cases it should place its own algorithm into the event's default callback.
+2. In most cases the function should place its own algorithm into the event's default callback.
    This allows event listeners to control the event-stack with **`event.defaultFunction()`** and **`event.preventDefault()`**.
 
-3. The event emitter as well as event listeners should access arguments exclusively via **`event.args`**.
+3. The related event emitter as well as event listeners should access arguments exclusively via **`event.args`**.
 
 4. Event listeners should preferably use **`event.preventDefault()`** over **`event.defaultFunction()`** to allow other listeners equal control over the event-stack.
 
 
-Migration to event emitter
---------------------------
+Transition to event emitter
+---------------------------
 ```ts
 class Example {
     public records: Record<string, number> = {};
@@ -60,8 +60,8 @@ class Example {
 ```
 
 
-Migration from wrap to event listener
--------------------------------------
+Transition from wrap to event listener
+--------------------------------------
 ```ts
 function compose(ExampleClass: typeof Example) {
     wrap(ExampleClass, 'get', function (
