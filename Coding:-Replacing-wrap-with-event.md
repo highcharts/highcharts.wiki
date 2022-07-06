@@ -1,4 +1,4 @@
-The usage of **`wrap`** is not compatible with async ESM imports and therefor has become deprecated.
+The usage of **`wrap`** is not compatible with async ESM imports and therefore has become deprecated.
 Instead the event system has been improved to make it suitable as an alternative to the **`wrap`** method.
 The following example gives you an insight into the necessary steps to replace **`wrap`** with events.
 
@@ -9,7 +9,7 @@ The following example gives you an insight into the necessary steps to replace *
 
 3. The event emitter as well as event listeners should access arguments exclusively over **`event.args`**.
 
-4. Event listeners should preferably use **`event.preventDefault()`** over **`event.defaultCallback()`** to allow other listeners equal control over the event-stack.
+4. Event listeners should preferably use **`event.preventDefault()`** over **`event.defaultCallback()`** to allow other listeners equal control via the event-stack.
 
 
 Migration to event emitter
