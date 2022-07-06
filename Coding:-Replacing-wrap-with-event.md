@@ -5,7 +5,7 @@ The following example gives you an insight into the necessary steps to replace *
 1. The function of interest has to emit an event with **`event.args`** and **`event.result`**.
 
 2. It should also place its own algorithm into the event's default callback.
-   This allows event listeners full control over the event-stack with **`event.defaultCallback()`** and **`event.preventDefault()`**.
+   This allows event listeners to control the event-stack with **`event.defaultCallback()`** and **`event.preventDefault()`**.
 
 3. The event emitter as well as event listeners should access arguments exclusively over **`event.args`**.
 
