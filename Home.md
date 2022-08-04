@@ -6,7 +6,6 @@
 * [Accessibility](https://www.highcharts.com/blog/accessibility/) helps to reach all users.
 * [Chart Chooser](https://www.highcharts.com/blog/chartchooser/) guides you to the best chart type for your data.
 * [Highcharts Changelog](https://www.highcharts.com/changelog)
-* [Highcharts License]()
 
 ## Developing on Highcharts
 * [Contributing Guide](https://github.com/highcharts/highcharts/blob/master/CONTRIBUTING.md)
