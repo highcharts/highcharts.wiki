@@ -8,7 +8,7 @@ JSDoc Tags
 | Tag           | 🟪 | 🟡 | Description |
 |---------------|----|-----|-------------|
 | `@class`      | 🟪 |     | |
-| `@default`    | 🟪 | 🟡 | |
+| `@default`    |    | 🟡 | |
 | `@deprecated` | 🟪 | 🟡 | Needs a version value to be included in API Declarations. |
 | `@function`   | 🟪 |     | |
 | `@ignore`     | 🟪 |     | |
