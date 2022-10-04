@@ -13,6 +13,7 @@ Here you find common topics to get you started. If you wonder whether Highcharts
 * [Security Guide](https://github.com/highcharts/highcharts/blob/master/SECURITY.md)
 * [Highcharts Samples](https://github.com/highcharts/highcharts/blob/master/samples/readme.md)
 * [TypeScript Guide](https://github.com/highcharts/highcharts/blob/master/ts/README.md)
+* [Code Migration: JSDoc Tags for API and Declarations](https://github.com/highcharts/highcharts/wiki/Coding:-JSDoc-Tags-for-API-and-Declarations)
 * [Code Migration: Replacing wrap with event](https://github.com/highcharts/highcharts/wiki/Coding:-Replacing-wrap-with-event)
 
 ## Developing for Highcharts
