@@ -9,7 +9,7 @@ JSDoc Tags
 |---------------|----|-----|-------------|
 | `@class`      | 🟪 |     | |
 | `@default`    |    | 🟡 | |
-| `@deprecated` | 🟪 | 🟡 | Needs a version value to be included in API Declarations. |
+| `@deprecated` | 🟪 | 🟡 | Needs a version value to be included in TypeScript declarations. |
 | `@function`   | 🟪 |     | |
 | `@ignore`     | 🟪 |     | |
 | `@name`       | 🟪 |     | |
