@@ -8,7 +8,7 @@ JSDoc Tags
 | Tag           | 🟪 | 🟡 | Description |
 |---------------|----|-----|-------------|
 | `@class`      | 🟪 |     | |
-| `@default`    |    | 🟡 | |
+| `@default`    |    | 🟡 | Expects a default value. Optionally can come first product keys curly brackets `{…}` separated by the pipe character `|`, to limit the default value to specific products. |
 | `@deprecated` | 🟪 | 🟡 | Needs a version value to be included in TypeScript declarations. |
 | `@function`   | 🟪 |     | |
 | `@ignore`     | 🟪 |     | |
@@ -36,5 +36,5 @@ Custom Tags
 | `@ignore-option` |    | 🟡 | This will prevent an option from be picked up in API options. |
 | `@parentoption`  |    | 🟡 | The properties of the following object get assigned to the given name path. |
 | `@product`       | 🟪 | 🟡 | Product keys (as in `api.highcharts.com/…/` separated by spaces. As default options get assigned to all products. |
-| `@productdesc`   |    | 🟡 | Adds a product-specific description. First the product key in curly brackets `{…}`, followed by the description to add. |
+| `@productdesc`   |    | 🟡 | Adds a product-specific description. First comes the product keys in curly brackets `{…}` separated by the pipe character `|`, followed by the description to add. |
 | `@sample`        |    | 🟡 | |
