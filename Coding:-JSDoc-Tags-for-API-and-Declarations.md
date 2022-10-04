@@ -1,6 +1,6 @@
 Symbols represent:
 - 🟪: API Class Reference / TypeScript declarations
-- 🟡: API Option / TypeScript declarations
+- 🟡: API Options / TypeScript declarations
 
 JSDoc Tags
 ----------
