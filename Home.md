@@ -11,8 +11,8 @@ Here you find common topics to get you started. If you wonder whether Highcharts
 ## Developing on Highcharts
 * [Contributing Guide](https://github.com/highcharts/highcharts/blob/master/CONTRIBUTING.md)
 * [Security Guide](https://github.com/highcharts/highcharts/blob/master/SECURITY.md)
-* [Highcharts Samples](https://github.com/highcharts/highcharts/tree/master/samples#readme)
-* [TypeScript Guide](https://github.com/highcharts/highcharts/blob/master/ts#readme)
+* [Highcharts Samples](https://github.com/highcharts/highcharts/blob/master/samples/readme.md)
+* [TypeScript Guide](https://github.com/highcharts/highcharts/blob/master/ts/README.md)
 * [Code Migration: Replacing wrap with event](https://github.com/highcharts/highcharts/wiki/Coding:-Replacing-wrap-with-event)
 
 ## Developing for Highcharts
