@@ -22,7 +22,7 @@ JSDoc Tags
 | `@since`      | 🟪 | 🟡 | |
 | `@throws`     | 🟪 |     | |
 | `@todo`       | 🟪 | 🟡 | |
-| `@type`       | 🟪 | 🟡 | |
+| `@type`       | 🟪 | 🟡 | Expects the type or the type union in curly brackets `{…}`. |
 | `@version`    | 🟪 | 🟡 | |
 
 Custom Tags
@@ -31,10 +31,10 @@ Custom Tags
 | Tag              | 🟪 | 🟡 | Description |
 |------------------|----|-----|-------------|
 | `@apioption`     |    | 🟡 | |
-| `@declare`       |    | 🟡 | |
+| `@declare`       |    | 🟡 | TypeScript only. Moves the type in declarations to an alias or interface with the given name. |
 | `@extends`       |    | 🟡 | |
-| `@ignore-option` |    | 🟡 | |
-| `@parentoption`  |    | 🟡 | |
-| `@product`       | 🟪 | 🟡 | |
-| `@productdesc`   |    | 🟡 | |
+| `@ignore-option` |    | 🟡 | This will prevent an option from be picked up in API options. |
+| `@parentoption`  |    | 🟡 | The properties of the following object get assigned to the given name path. |
+| `@product`       | 🟪 | 🟡 | Product keys (as in `api.highcharts.com/…/` separated by spaces. As default options get assigned to all products. |
+| `@productdesc`   |    | 🟡 | Adds a product-specific description. First the product key in curly brackets `{…}`, followed by the description to add. |
 | `@sample`        |    | 🟡 | |
