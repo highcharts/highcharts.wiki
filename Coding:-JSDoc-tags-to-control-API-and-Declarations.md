@@ -2,7 +2,7 @@ Symbols represent:
 - 🟪: API Declaration
 - 🟡: API Option
 
-JSDoc tags
+JSDoc Tags
 ----------
 
 | Tag           | 🟪 | 🟡 | Description |
@@ -25,7 +25,7 @@ JSDoc tags
 | `@type`       | 🟪 | 🟡 | |
 | `@version`    | 🟪 | 🟡 | |
 
-Custom tags
+Custom Tags
 -----------
 
 | Tag              | 🟪 | 🟡 | Description |
