@@ -1,6 +1,14 @@
-Symbols represent:
-- 🟪: API Class Reference / TypeScript declarations
-- 🟡: API Options / TypeScript declarations
+General rules:
+- Descriptions should always start in a new line after the tag.
+- `@apioption` and `@optionparent` need to be the last API Options tag.
+- `@apioption` doclets without following code have to come before doclets with code. Closing parentheses do not count as code.
+- API options should be exclusively defined in `…Defaults.ts` files.
+- API interfaces should be defined in the class file referencing it.
+- API class references must not be defined in `…Defaults.ts` files.
+
+Symbols represents the scope the tag is used for:
+- 🟪: API class reference / TypeScript declarations
+- 🟡: API options / TypeScript declarations
 
 JSDoc Tags
 ----------
@@ -15,15 +23,14 @@ JSDoc Tags
 | `@name`       | 🟪 |     | |
 | `@param`      | 🟪 |     | |
 | `@private`    | 🟪 | 🟡 | When combining API Declarations and API Options, use after `@apioption`/`@optionparent` to avoid options exposure in [class reference](https://api.highcharts.com/class-reference/global). |
-| `@readonly`   | 🟪 |     | |
-| `@requires`   | 🟪 | 🟡 | |
-| `@return`     | 🟪 |     | |
-| `@see`        | 🟪 | 🟡 | |
-| `@since`      | 🟪 | 🟡 | |
-| `@throws`     | 🟪 |     | |
-| `@todo`       | 🟪 | 🟡 | |
+| `@readonly`   | 🟪 |     | Marks an element as readonly, so that users get an error in TypeScript when trying to change it. This does not make an element readonly for real, just indicates the intention of usage. |
+| `@requires`   | 🟪 | 🟡 | Lists a path to a module to make it work. For official public elements this the path in [code.highcharts.com](https://code.highcharts.com). For internal elements this is the path in the `/ts` folder. |
+| `@return`     | 🟪 |     | Expects the type or the type union in curly brackets `{…}`, followed by a description. |
+| `@see`        | 🟪 | 🟡 | Define a markdown link to some other element. Expects the URL hash with the element path. |
+| `@since`      | 🟪 | 🟡 | Expects a version value to indicate the first appearance of an element in the public API. For option the version gets otherwise inherited from the parent option node. |
+| `@throws`     | 🟪 |     | Define an `Error` thrown by the function. See the JSDoc documentation. |
+| `@todo`       | 🟪 | 🟡 | An official note of necessary changes to a documented element. |
 | `@type`       | 🟪 | 🟡 | Expects the type or the type union in curly brackets `{…}`. |
-| `@version`    | 🟪 | 🟡 | |
 
 Custom Tags
 -----------
@@ -35,7 +42,7 @@ Custom Tags
 | `@exclude`       |    | 🟡 | List of properties from `@extends` sources to not be included, separated by space. |
 | `@extends`       |    | 🟡 | List of name paths to copy properties from, separated by komma character `,`. Some property tags will not be copied like `@default`. |
 | `@ignore-option` |    | 🟡 | This will prevent an option from be picked up in API options. |
-| `@parentoption`  |    | 🟡 | The properties of the following object get assigned to the given name path. This tag has to be the **last** API option tag in a doclet! |
+| `@optionparent`  |    | 🟡 | The properties of the following object get assigned to the given name path. This tag has to be the **last** API option tag in a doclet! |
 | `@product`       | 🟪 | 🟡 | Product keys (as in `api.highcharts.com/…/` separated by spaces. As default options get assigned to all products. |
 | `@productdesc`   |    | 🟡 | Adds a product-specific description. First comes the product keys in curly brackets `{…}` separated by the pipe character `\|`, followed by the description to add. |
 | `@sample`        |    | 🟡 | First comes the product keys in curly brackets `{…}` separated by the pipe character `\|`. Second comes the path to the demo inside the `/sample` folder. Third comes the description of the demo. |
