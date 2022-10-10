@@ -15,13 +15,13 @@ JSDoc Tags
 
 | Tag           | 🟪 | 🟡 | Description |
 |---------------|----|-----|-------------|
-| `@class`      | 🟪 |     | |
+| `@class`      | 🟪 |     | Adds a constructor to the class pattern. |
 | `@default`    |    | 🟡 | Expects a default value. Optionally can come first product keys in curly brackets `{…}` separated by the pipe character `\|`, to limit the default value to specific products. |
 | `@deprecated` | 🟪 | 🟡 | Needs a version value to be included in TypeScript declarations. |
-| `@function`   | 🟪 |     | |
-| `@ignore`     | 🟪 |     | |
-| `@name`       | 🟪 |     | |
-| `@param`      | 🟪 |     | |
+| `@function`   | 🟪 |     | Defines the namespace of the trailing function. |
+| `@ignore`     | 🟪 |     | Skips processing of the comment block. |
+| `@name`       | 🟪 |     | Defines a member of a namespace, usually a class or an interface. |
+| `@param`      | 🟪 |     | Defines a parameter for the constructor or function. Expects the type or the type union in curly brackets `{…}`, followed by the parameter name and a description. |
 | `@private`    | 🟪 | 🟡 | When combining API Declarations and API Options, use after `@apioption`/`@optionparent` to avoid options exposure in [class reference](https://api.highcharts.com/class-reference/global). |
 | `@readonly`   | 🟪 |     | Marks an element as readonly, so that users get an error in TypeScript when trying to change it. This does not make an element readonly for real, just indicates the intention of usage. |
 | `@requires`   | 🟪 | 🟡 | Lists a path to a module to make it work. For official public elements this the path in [code.highcharts.com](https://code.highcharts.com). For internal elements this is the path in the `/ts` folder. |
