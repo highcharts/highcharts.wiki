@@ -39,7 +39,7 @@ Now you have the complete set of interfaces for all options.
 ## Structure
 ```TypeScript
 export interface INode {
-    children: Utils.Dictionary<INode>;
+    children: Dictionary<INode>;
     doclet: IDoclet;
     meta: IMeta;
 }
@@ -49,7 +49,7 @@ export interface IDoclet {
     context?: string;
     declare?: string;
     default?: (boolean|null|number|string);
-    defaultByProduct?: Utils.Dictionary<string>;
+    defaultByProduct?: Dictionary<string>;
     defaultvalue?: string;
     deprecated?: (boolean|string);
     description?: string;
