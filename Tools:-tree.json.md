@@ -38,23 +38,26 @@ Now you have the complete set of interfaces for all options.
 
 ## Structure
 ```TypeScript
-interface INode {
-    children: Dictionary<INode>;
+export interface INode {
+    children: Utils.Dictionary<INode>;
     doclet: IDoclet;
     meta: IMeta;
 }
 
-interface IDoclet {
+export interface IDoclet {
     access?: string;
     context?: string;
-    default?: IDefault;
-    defaultByProduct?: Dictionary<string>;
+    declare?: string;
+    default?: (boolean|null|number|string);
+    defaultByProduct?: Utils.Dictionary<string>;
     defaultvalue?: string;
-    deprecated?: boolean;
+    deprecated?: (boolean|string);
     description?: string;
     exclude?: Array<string>;
     extends?: string;
+    internal?: boolean;
     products?: Array<string>;
+    sample?: ISample;
     samples?: Array<ISample>;
     see?: Array<string>;
     since?: string;
@@ -64,35 +67,35 @@ interface IDoclet {
     values?: string;
 }
 
-interface IMeta {
-    filename: string;
-    line: number;
-    lineEnd: number;
+export interface IMeta {
     column?: number;
-    default?: (boolean|number|string);
+    default?: (boolean|null|number|string);
+    filename?: string;
     fullname?: string;
+    line?: number;
+    lineEnd?: number;
     name?: string;
 }
 
-interface IDefault {
-    value: string;
+export interface IDefault {
+    value: (boolean|null|number|string);
     product: Array<string>;
 }
 
-interface ISample {
+export interface ISample {
     value: string;
     products: Array<string>
     name?: string;
 }
 
-interface ITags {
+export interface ITags {
     originalTitle: string;
     text: string;
     title: string;
     value: string;
 }
 
-interface IType {
+export interface IType {
     names: Array<string>;
 }
 ```
