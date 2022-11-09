@@ -11,6 +11,7 @@ Here you find common topics to get you started. If you wonder whether Highcharts
 ## Developing on Highcharts
 * [Contributing Guide](https://github.com/highcharts/highcharts/blob/master/CONTRIBUTING.md)
 * [Security Guide](https://github.com/highcharts/highcharts/blob/master/SECURITY.md)
+* [Changelog Guide](https://github.com/highcharts/highcharts/tree/master/changelog#writing-content-for-the-changelog)
 * [Highcharts Samples](https://github.com/highcharts/highcharts/blob/master/samples/readme.md)
 * [TypeScript Guide](https://github.com/highcharts/highcharts/blob/master/ts/README.md)
 * [Code Migration: JSDoc Tags for API and Declarations](https://github.com/highcharts/highcharts/wiki/Coding:-JSDoc-Tags-for-API-and-Declarations)
