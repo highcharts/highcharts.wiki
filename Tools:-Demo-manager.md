@@ -22,6 +22,6 @@ Note that this assumes the demo-manager repo is in the same directory as the Hig
 * Run `npm i` in both the root and `frontend` directory.
 * `cd frontend` (the rest of the scripts are run from the `frontend` directory.
 * `npm run build-samples` to build required samples files.
-* Set `CODE_PATH=http://localhost:3031` in `.env.development`
+* (Set `CODE_PATH=http://localhost:3031` in `.env.development` to use code from utils)
 * `npm run dev` to start the dev server
 
